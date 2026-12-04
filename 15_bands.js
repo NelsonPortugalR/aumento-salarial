@@ -3,7 +3,7 @@
    No editar a mano: corre `npm run data:model` para regenerar.
    ============================================================ */
 const MARKET = {
- "version": "2026-11-18",
+ "version": "2026-12-04",
  "target_month": "2026-10",
  "reference": "Lima Metropolitana, empresa de 101 a 500 personas, 3 a 5 años en el puesto, puesto y sector promedio; sueldo bruto mensual más variable promedio",
  "levels": {
